@@ -1,0 +1,27 @@
+node_modules/
+dist/
+.env*
+!.env.example
+*.tsbuildinfo
+qa-artifacts/
+*.log
+
+# Local-only files excluded from public source
+.env
+.env.*
+!.env.example
+.dev.vars*
+*.pem
+*.key
+*.sqlite*
+*.db
+*.db-shm
+*.db-wal
+*.log
+node_modules/
+dist/
+.next/
+.vinext/
+.wrangler/
+.hallmark/
+*.tsbuildinfo

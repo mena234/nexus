@@ -1,0 +1,15 @@
+import noise from "./noise.glsl?raw";
+import coreVertexSource from "./core.vert.glsl?raw";
+import coreFragmentSource from "./core.frag.glsl?raw";
+export const coreVertex = coreVertexSource.replace("// __NOISE__", noise);
+export const coreFragment = coreFragmentSource.replace("// __NOISE__", noise);
+export { default as particleVertex } from "./particle.vert.glsl?raw";
+export { default as particleFragment } from "./particle.frag.glsl?raw";
+export { default as hologramVertex } from "./hologram.vert.glsl?raw";
+export { default as hologramFragment } from "./hologram.frag.glsl?raw";
+export { default as atmosphereVertex } from "./atmosphere.vert.glsl?raw";
+export { default as atmosphereFragment } from "./atmosphere.frag.glsl?raw";
+export { default as waveVertex } from "./wave.vert.glsl?raw";
+export { default as waveFragment } from "./wave.frag.glsl?raw";
+export { default as networkVertex } from "./network.vert.glsl?raw";
+export { default as networkFragment } from "./network.frag.glsl?raw";
