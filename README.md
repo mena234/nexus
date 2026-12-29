@@ -2,7 +2,7 @@
 
 An interactive 3D digital universe built with procedural geometry and shaders. Six fictional technology systems orbit an energy core; select one to explore its visual structure and surrounding particle field.
 
-**[Open the live demo](https://nexus.ramzy.tech/)** · [Developer guide](DEVELOPMENT.md)
+**[Open the live demo](https://nexus-digital-universe.mina299222.chatgpt.site/)** · [Developer guide](DEVELOPMENT.md)
 
 ## What you can explore
 
